@@ -1,5 +1,3 @@
-# 🩺 ohlcv-doctor — Candlestick Data Audit & Auto-Healing Studio
+# ohlcv-doctor
 
-**ohlcv-doctor** — это легкая Python-библиотека с нулевыми зависимостями (только стандартная библиотека stdlib) и интерактивная браузерная студия для аудита, диагностики и автолечения биржевых свечных данных (OHLCV) перед бэктестингом или живой торговлей.
-
-Полное описание проекта, примеры использования в качестве библиотеки, код Quality Gate и документацию вы можете найти в официальном репозитории [RMchel/OHLCV-doctor](https://github.com/RMchel/OHLCV-doctor).
+Bilingual README for OHLCV Doctor studio and library.
